@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1250px;
+    width: 90%;
+    margin: auto;
+
+}
+
+/* header section start */
+
+
+
+.nav-bar {
+    height: 10vh;
+    width: 100%;
+    background-color: rgba(245, 245, 245, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #44444e65;
+    padding: 0 200px;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+} 
+
+.nav-logo img {
+    width: 12rem;
+    border-radius: 1rem;
+}
+
+.nav-logo ul {
+    display: flex;
+    padding-left: 60px;
+    gap: 40px;
+}
+
+.nav-link li {
+    font-family: "roboto";
+    font-weight: 600;
+    font-size: 1rem;
+    color: #44444E;
+    cursor: pointer;
+}
+
+.nav-link a li:hover {
+    color: #000;
+}
+
+.nav-iocn {
+    display: flex;
+    gap: 30px;
+    font-size: 1.3rem;
+    color: #44444E;
+}
+
+.nav-iocn i:hover {
+    color: rgb(39, 39, 229);
+}
+.nav-iocn i:last-child:hover {
+    color: red;
+}
+
+/* hero section start */
+
+.hero-section {
+    background-image: url(hero-img.jpg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+    height: 90vh;
+}
+
+.hero-information {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    text-transform: uppercase;
+}
+
+.hero-information span {
+    font-size: 1.3rem;
+    font-weight: 600;
+    font-family: "Noto Sans", sans-serif;
+}
+
+.hero-information h2 {
+    font-size: 4rem;
+    padding: 25px 0;
+}
+
+.hero-information a {
+    background-color: rgb(77, 77, 255);
+    color: #fff;
+    font-size: 15px;
+    padding: 10px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+}
+
+.hero-information a:hover {
+    background-color: rgb(0, 0, 251) ;
+}
+
+/* category section start */
+
+
+.category-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px 0;
+}
+
+.product-category {
+    display:flex;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.23);
+    position: relative;
+}
+
+.product-category h4 {
+    font-size: 1.9rem;
+    font-weight: 600;
+    font-family: roboto;
+}
+
+.category-caption {
+  position: absolute;
+  left: 30px;
+  top: 20px;
+}
+
+.product-category span {
+    font-size: .9rem;
+    font-weight: 600;
+    font-family: roboto;
+}
+
+.product-category img {
+    height: 260px;
+}
